@@ -43,7 +43,7 @@ Button(
     },
 ```
 
-## Demonstração
+## DEMONSTRAÇÃO
 
 <img src="https://github.com/user-attachments/assets/75cef24f-9e9e-4edf-bb52-01d77fbe1e04" alt="demonstracao" width="350"/>
 
