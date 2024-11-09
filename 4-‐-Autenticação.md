@@ -29,6 +29,7 @@ Para utilizar essa função, instanciamos os ViewModels no `Login.kt` da seguint
 ```
 
 E a verificação dos valores é feita no seguinte trecho de código do `Login.kt`:
+
 ```kotlin
 Button(
     onClick = {
@@ -41,6 +42,12 @@ Button(
         )
     },
 ```
+
+## Demonstração
+
+<img src="https://github.com/user-attachments/assets/75cef24f-9e9e-4edf-bb52-01d77fbe1e04" alt="demonstracao" width="350"/>
+
+
 
 ## DÚVIDAS E SOLUÇÕES
 
